@@ -64,6 +64,7 @@ function reiniciarJogo() {
     exibirMensagemInicial();
     document.getElementById('reiniciar').setAttribute('disabled', true)
 }
+let desafio = "Hora do desafio";
 
 
 
